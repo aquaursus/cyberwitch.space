@@ -99,7 +99,7 @@ button:active {
     padding: 15px;
     min-width: 320px;
     overflow: auto;
-    min-height: 300px;
+    min-height: 400px;
     width: 29%;
 }
 
@@ -120,7 +120,7 @@ button:active {
 }
 
 .booty {
-    position: absolute; /* or absolute */
+    position: relative; /* or absolute */
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
