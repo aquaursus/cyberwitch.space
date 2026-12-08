@@ -17,8 +17,7 @@ h1 {
 }
 
 h2,
-h3
-{
+h3 {
     font-size: 18px;
 }
 
@@ -53,12 +52,10 @@ button {
     color: white;
     background-color: black;
     cursor: pointer;
-    
+
 }
 
-button:active {
-    
-}
+button:active {}
 
 @font-face {
     font-family: 'PixelFont';
